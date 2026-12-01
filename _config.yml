@@ -50,6 +50,9 @@ highlight:
   tab_replace: ''
   wrap: true
   hljs: false
+  exclude_languages:
+    - mermaid # Leave ```mermaid blocks to the theme's Mermaid renderer
+
 prismjs:
   preprocess: true
   line_number: true

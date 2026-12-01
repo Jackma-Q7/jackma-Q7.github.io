@@ -71,6 +71,10 @@ math:
   mathjax:
     tags: ams
 
+mermaid:
+  enable: true
+  code_write: true
+
 footer:
   owner:
     since: 2026

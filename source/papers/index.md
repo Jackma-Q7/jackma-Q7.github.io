@@ -15,6 +15,7 @@ comments: false
   <a class="resource-link" href="/papers/2026/11/feature-modulation-transformer/"><strong><i class="fas fa-file-lines" aria-hidden="true"></i> CRAFT</strong><span>Feature Modulation Transformer · 高频先验交叉精化全局表征，融合 CNN 与 Transformer 的图像超分辨率网络</span></a>
   <a class="resource-link" href="/papers/2026/12/cspnet/"><strong><i class="fas fa-file-lines" aria-hidden="true"></i> CSPNet</strong><span>A New Backbone that can Enhance Learning Capability of CNN · 跨阶段局部网络截断梯度流、消除重复梯度信息</span></a>
   <a class="resource-link" href="/papers/2026/12/shvit/"><strong><i class="fas fa-file-lines" aria-hidden="true"></i> SHViT</strong><span>Single-Head Vision Transformer with Memory Efficient Macro Design · 单头自注意力只处理部分通道、消除多头冗余</span></a>
+  <a class="resource-link" href="/papers/2026/12/rethinking-fpn/"><strong><i class="fas fa-file-lines" aria-hidden="true"></i> Rethinking FPN</strong><span>Rethinking Features-Fused-Pyramid-Neck for Object Detection · 软近邻插值缓解 FPN 类颈部逐点融合的特征不对齐问题</span></a>
 </div>
 
 新的论文笔记，会在这里慢慢更新。

@@ -65,6 +65,9 @@ search:
 code_blocks:
   macStyle: true
 
+toc:
+  number: false
+
 math:
   use: mathjax
   per_page: false
